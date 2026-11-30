@@ -1,0 +1,33 @@
+{
+  "feature_names": [
+    "followers_count",
+    "friends_count",
+    "posts_count",
+    "verified",
+    "is_private",
+    "has_profile_pic",
+    "has_url",
+    "account_age_days",
+    "posts_per_day",
+    "follower_friend_ratio",
+    "friend_follower_ratio",
+    "followers_log",
+    "friends_log",
+    "screen_name_len",
+    "name_len",
+    "desc_len",
+    "has_description",
+    "screen_name_has_bot_word",
+    "name_has_bot_word",
+    "screen_name_num_suffix",
+    "screen_name_digit_ratio",
+    "graph_clustering_coef",
+    "graph_degree_centrality",
+    "graph_closeness_centrality",
+    "graph_neighbor_bot_rate"
+  ],
+  "model_type": "random_forest",
+  "platform": "instagram",
+  "test_roc_auc": 0.8891,
+  "median_account_age_days": 1761.0
+}
